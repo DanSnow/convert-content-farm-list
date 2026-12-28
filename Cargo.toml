@@ -8,5 +8,5 @@ license = "MIT"
 [dependencies]
 indoc = "2.0.8"
 jiff = "1.0.2"
-rootcause = "0.13.0"
+rootcause = "1.0.0"
 ureq = "3.5.2"

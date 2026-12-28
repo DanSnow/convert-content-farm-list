@@ -349,9 +349,9 @@ dependencies = [
 
 [[package]]
 name = "rootcause"
-version = "0.13.1"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a83adfc5da1469167ca8f1f9d528823ccdb7200f865491c9be1dc5e44df4e026"
+checksum = "439c7d0d2301bfed2708b796c15051c4ceae724a122f7ea5abb8b86cc58f1bd8"
 dependencies = [
  "hashbrown",
  "indexmap",
@@ -362,9 +362,9 @@ dependencies = [
 
 [[package]]
 name = "rootcause-internals"
-version = "0.13.1"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "823355ef01beac098309da62b0d15702251f220223d177dfb39ffdf0db291239"
+checksum = "3245ddaf9626858ff260db75db7bb493b64cbe788b0339b8169a9bda28107db5"
 dependencies = [
  "triomphe",
 ]
